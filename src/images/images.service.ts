@@ -98,10 +98,6 @@ export class ImagesService {
 
   }
 
-  // update(id: number, updateImageDto: UpdateImageDto) {
-  //   return `This action updates a #${id} image`;
-  // }
-
   remove(id: number) {
     return this.databaseService.images.delete({
       where:{id}

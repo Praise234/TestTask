@@ -24,7 +24,18 @@
 
 ## Description
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+This project is a NestJS REST API for a lightweight company activity platform. It manages user accounts, Firebase authentication, role-protected company records, image uploads, and recipient-specific notifications. PostgreSQL persistence is handled through Prisma, while global validation, CORS, throttling, and Firebase token guards protect the API.
+
+## API
+
+The API uses URI versioning with the global prefix `/api`. Version 1 endpoints are available under `/api/v1`, for example:
+
+- `POST /api/v1/accounts` creates an account.
+- `POST /api/v1/accounts/login` authenticates a user.
+- `POST /api/v1/accounts/logout` revokes Firebase refresh tokens.
+- `GET /api/v1/companydetails`, `/api/v1/images`, and `/api/v1/notifications` provide the protected resource endpoints.
+
+The server listens on port `3010` by default.
 
 ## Installation
 

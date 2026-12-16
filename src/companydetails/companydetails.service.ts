@@ -112,11 +112,4 @@ export class CompanydetailsService {
 
   }
 
-  // update(id: number, updateCompanydetailDto: UpdateCompanydetailDto) {
-  //   return `This action updates a #${id} companydetail`;
-  // }
-
-  // remove(id: number) {
-  //   return `This action removes a #${id} companydetail`;
-  // }
 }
